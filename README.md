@@ -1,16 +1,15 @@
-## Hi there 👋
+<details>
 
-<!--
-**fqssilian/fqssilian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<summary>Tips for collapsed sections</summary>
 
-Here are some ideas to get you started:
+### You can add a header
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+You can add text within a collapsed section.
+
+You can add an image or a code block, too.
+
+```ruby
+   puts "Hello World"
+```
+
+</details>
