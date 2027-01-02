@@ -151,7 +151,7 @@ hello there! i'm (auntie) merveille, a shelly main & fan that has retired from 1
           
  * i am a mostly grown adult, *please keep that in mind!* don't treat me as if i'm your intimate friend, i prefer to be a distant reliable adult figure ^_^
  * i am very new to safe server and am unaware of most controversies. please feel free to inform me! i promise i don't bite.
- * i am pro-goodfaith and general queer inclusionist. i am <a href="https://mogai.miraheze.org/wiki/Velaurian">velaurian</a>
+ * i am pro-goodfaith and in general a queer inclusionist. i am <a href="https://mogai.miraheze.org/wiki/Velaurian">velaurian</a>
  * i am <a href="https://peacefic.carrd.co/#">peacefic</a> and refuse to discuss dark topics in this server. do not involve me in nsfw/nsfl discourse!!!
  * i am taken and would prefer that absolutely no romantic or similar gestures are made towards me. please and thank you!
 
