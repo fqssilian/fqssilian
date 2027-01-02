@@ -13,9 +13,21 @@
  
 <img width="46%" alt="image-ezgif com-effects" src="https://file.garden/ZYNF_8Fgsgr29YN2/cloudivtop.png" />
 <br>
-credits to <a href="https://github.com/gachapun">user gachapun</a> for profile code</div>
 <br>
 
+<div align="center">
+<table cellspacing="0" cellpadding="0">
+<tr>
+<td width="340" valign="top">
+      credits to <a href="https://github.com/gachapun">user gachapun</a> for profile code</div>
+</td>
+</tr>
+</table>
+</div>
+</table>
+<br>
+
+<br>
 
 
 
