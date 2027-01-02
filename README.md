@@ -1,14 +1,19 @@
 
 
 
-<img align="left" src="https://file.garden/ZYNF_8Fgsgr29YN2/leftbar.png" width="16%" >
-
-
+<img align="left" src="https://file.garden/ZYNF_8Fgsgr29YN2/leftbar.png" width="16%">
 <img align="right" src="https://file.garden/ZYNF_8Fgsgr29YN2/rightbar.png" width="16%">
+<div align="center">
+      <img src="https://komarev.com/ghpvc/?username=fqssilian&color=7092b5&style=plastic&abbreviated=true&label=🌈 " alt="profile views" width="56" />
+      </div>  
 
+</div>
 <br><br>
 <div align="center">
-<img width="46%" alt="image-ezgif com-effects" src="https://file.garden/ZYNF_8Fgsgr29YN2/cloudivtop.png" /> </div>
+ 
+<img width="46%" alt="image-ezgif com-effects" src="https://file.garden/ZYNF_8Fgsgr29YN2/cloudivtop.png" />
+<br>
+credits to <a href="https://github.com/gachapun">user gachapun</a> for profile code</div>
 <br>
 
 
@@ -18,7 +23,6 @@
 <div align="center">
 <img src="https://file.garden/ZYNF_8Fgsgr29YN2/rbshellrender.png" width="40%"/>
 <br><br>
-<img src="https://file.garden/ZYNF_8Fgsgr29YN2/a5556a4c.gif" width="20" alt="icon"/>
 
 𓊆　merveille/pôko/carolle　𓊇
 <br>
@@ -27,7 +31,6 @@ it/her/thon, never use he/they
 interhormonal femache girl
 <br>
 20 y/o⠀˗͜˗˗˗͜˗⠀lovingly taken ♡
-<img src="https://file.garden/ZYNF_8Fgsgr29YN2/tumblr_5d642905558e7a2d4c052b9aa0e08dd0_b564152e_75.gif"/>
 &nbsp;
 <br>
 disabled, neurodiv, mentally ill
@@ -45,13 +48,13 @@ disabled, neurodiv, mentally ill
  &nbsp;&nbsp; <img src="https://file.garden/ZYNF_8Fgsgr29YN2/tumblr_5d642905558e7a2d4c052b9aa0e08dd0_b564152e_75.gif" width="20"  alt="icon" />&nbsp;&nbsp;<b>about me
 </b></summary><br>
 
-<div align="center"><img src="https://github.com/user-attachments/assets/53f5e841-0594-48d9-84b2-210b3734c3c9" width="25%"></div>
+<div align="center"><img src="https://file.garden/ZYNF_8Fgsgr29YN2/Untitled2332_20261227003026.png" width="25%"></div>
 <div align="center">
 <table cellspacing="0" cellpadding="0">
 <tr>
 <td width="340" valign="top">
 
-hello there! i'm (auntie) merveille, a shelly main & fan that has retired from 18+ docks due to mental health reasons.
+hello there! i'm (auntie) merveille, a shelly main & fan that has retired from 18+ docks due to mental health reasons. i am a neet girlfailure from brazil and i love meeting new people! interactions are always welcome, but please whisper or sign my ata if i don't immediately respond; i am often offtab! please do not pull me into discourse.
 </td>
 </tr>
 </table>
@@ -60,31 +63,31 @@ hello there! i'm (auntie) merveille, a shelly main & fan that has retired from 1
 </div>
       
 <div align="center">
-  <img src="https://gifcity.carrd.co/assets/images/gallery74/e29c75d4.gif?v=3fc8f5cd" width="25" alt="icon" />
+  <img src="https://file.garden/ZYNF_8Fgsgr29YN2/tumblr_86c973ac23c3403f3390a4b920d76e21_87ee432b_75.gif" width="25" alt="icon" />
   &nbsp;&nbsp;
-  <a href="https://github.com/gachapun">relatable characters ???</a>
+  <a href="https://github.com/fqssilian">kin & introjection corner</a>
 </div>
   <br>
  <div align="center">
-<img width="70" alt="stamp" src="https://github.com/user-attachments/assets/eb34b76e-d977-475a-a930-6d8193f099ab" /><img width="70" alt="stamp (1)" src="https://github.com/user-attachments/assets/fff1f3a4-2580-4a52-9a9f-8909af1ae29d" /><img width="70" alt="stamp (2)" src="https://github.com/user-attachments/assets/3128de3b-a4cc-4525-9054-c207c508e15a" /><img width="70" alt="stamp (3)" src="https://github.com/user-attachments/assets/00969ffd-4714-476a-abb5-0835866225c4" /> </div>
+<img width="70" alt="dandy's world eclipse stamp" src="https://64.media.tumblr.com/1c839b7d10f8b69f5f8e0488e9091d28/80cfcee8ab688a54-48/s250x400/631b77df4888f7e16582263d3c74c57696f41ed1.gif" /><img width="70" alt="dandy's world shelly stamp" src="https://64.media.tumblr.com/1922b8c5c9ba74ef5280e8d6416b92ca/8c6e727132a26a66-1e/s100x200/3c585c0599fea740125436ce7fa72d693301861a.gif" /><img width="70" alt="stamp (1)" src="https://64.media.tumblr.com/e3d13b3b05e9e98eefcd352043a1a1cb/3548e0a51c843322-63/s100x200/ad76a39cff3b58206b3b561ba47d6e4c59f8967d.gif" /><img width="70" alt="stamp (2)" src="https://64.media.tumblr.com/b62b9d43c84dda674b3d923d5035b68d/89926871acc9ef8f-26/s100x200/9c7f4fcd90b51483ba3b4ba065a987184e448f69.gif" /><img width="70" alt="stamp (3)" src="https://64.media.tumblr.com/8cb1841685c43fae819baac7dc8893fa/834e42ca934b8af2-d7/s1280x1920/2af1496dce856b56e454530d64c1aa6e0ba061d7.png" /> </div>
          
 </div>
       </details>
   <hr />
   <details>
 <summary align="center">
-       &nbsp;&nbsp; <img src="https://gifcity.carrd.co/assets/images/gallery13/457fe0c3.gif?v=3fc8f5cd" width="20" alt="icon" />&nbsp;&nbsp;    
+       &nbsp;&nbsp; <img src="https://file.garden/ZYNF_8Fgsgr29YN2/1ae772cd.gif" width="20" alt="icon" />&nbsp;&nbsp;    
           <b>interests</b></summary>
 
     
 <br>  
 
 <p align="center">
-<a href="https://github.com/gachapun"><img src="https://static.wikia.nocookie.net/dandys-world-robloxhorror/images/0/08/Dandy%27s_World_Icon.png/revision/latest/scale-to-width-down/250?cb=20250210215037" width="50"></a>
+<a href="https://dandys-world-robloxhorror.fandom.com/wiki/Main_Page"><img src="https://static.wikia.nocookie.net/dandys-world-robloxhorror/images/0/08/Dandy%27s_World_Icon.png/revision/latest/scale-to-width-down/250?cb=20250210215037" width="50"></a>
 &nbsp;
-<a href="https://github.com/gachapun"><img src="https://preview.redd.it/my-submission-for-the-fear-and-hunger-icon-contest-this-v0-wtlr7xodpf6b1.png?auto=webp&s=4690e2479aa124864922e811bd5b8df506c5dd24" width="50"></a>
+<a href="https://hollowknight.wiki/w/Hollow_Knight"><img src="https://file.garden/ZYNF_8Fgsgr29YN2/db0enw6-92a4ff34-7247-45f1-8051-1ea40b2059ca.png" width="50"></a>
 &nbsp;
-<a href="https://github.com/gachapun"><img src="https://staticdelivery.nexusmods.com/mods/3333/images/7/7-1607466256-704411499.png" width="50"></a>
+<a href="https://hollowknight.wiki/w/Hollow_Knight:_Silksong"><img src="https://file.garden/ZYNF_8Fgsgr29YN2/ddb5s2k-1a71bd82-ebc9-4a7b-92b7-0d56a20e9c9e.png" width="50"></a>
 &nbsp;
  <a href="https://github.com/gachapun"><img src="https://images.steamusercontent.com/ugc/10505509285409609114/682A102FB2D2D94752F5003FD1B0FDC01991ABA4/" width="50"></a>
 &nbsp;
@@ -111,7 +114,7 @@ hello there! i'm (auntie) merveille, a shelly main & fan that has retired from 1
 <div align="center">
   <img src="https://gifcity.carrd.co/assets/images/gallery13/b09ca980.gif?v=3fc8f5cd" width="25" alt="icon" />
   &nbsp;&nbsp;
-  <a href="https://github.com/gachapun">da playlist !!!</a>
+  <a href="https://github.com/fqssilian">da playlist !!!</a>
 </div>
 <br>
 <p align="center">
@@ -161,7 +164,7 @@ I REALLY LOVE GACHAPUN BRU I DONT CARE WHAT ANYONE SAYS I SELF PROJECT ONTO THIS
 
   <details>
  <summary align="center">
-    &nbsp;&nbsp; <img src="https://gifcity.carrd.co/assets/images/gallery13/6716e245.gif?v=3fc8f5cd" width="20" alt="icon" />&nbsp;&nbsp;            
+    &nbsp;&nbsp; <img src="https://file.garden/ZYNF_8Fgsgr29YN2/tumblr_c1b149c3e4cc1319cf671133367b5972_8ef8fdaa_75.gif" width="20" alt="icon" />&nbsp;&nbsp;            
           <b>before int</b></summary>
 
 <br>   
@@ -170,21 +173,26 @@ I REALLY LOVE GACHAPUN BRU I DONT CARE WHAT ANYONE SAYS I SELF PROJECT ONTO THIS
 <tr>
 <td width="340" valign="top">
           
- * im an adult, *please keep that in mind!*
- * i dunno much about any controversy in this game so keep that in mind just incase im seen interacting with someone that has a bad history
+ * i am a mostly grown adult, *please keep that in mind!* don't treat me as if i'm your intimate friend, i prefer to be a distant reliable adult figure ^_^
+ * i am very new to safe server and am unaware of most controversies. please feel free to inform me! i promise i don't bite.
+ * i am pro-goodfaith and general queer inclusionist. i am <a href="https://mogai.miraheze.org/wiki/Velaurian">velaurian</a>
+ * i am <a href="https://peacefic.carrd.co/#">peacefic</a> and refuse to discuss dark topics in this server. do not involve me in nsfw/nsfl discourse!!!
+ * i am taken and would prefer that absolutely no romantic or similar gestures are made towards me. please and thank you!
 
 </td>
 </tr>
 </table>
 </div>
+</details>
 
-<br>   
+---
 
-
+  <details>
+    <summary align="center">
+    &nbsp;&nbsp; <img src="https://file.garden/ZYNF_8Fgsgr29YN2/a5556a4c.gif" width="20" alt="icon" />&nbsp;&nbsp;            
+          <b>i hate u</b></summary>
 <div align="center">
-  <img src="https://gifcity.carrd.co/assets/images/gallery05/c9e3b7df.gif?v=3fc8f5cd" width="20" height="20" alt="icon" />
-  &nbsp;&nbsp;
-  <b>iwc</b>
+
 </div>
 
 <div align="center">
@@ -192,27 +200,25 @@ I REALLY LOVE GACHAPUN BRU I DONT CARE WHAT ANYONE SAYS I SELF PROJECT ONTO THIS
 <tr>
 <td width="340" valign="top">
     
- * if you treat people's ignorance as a reason to ridicule them instead of an opportunity to educate them calmly
- * people who take ponytown too seriously like pls this is nawt twitter?
- * players who thinks its morally right to be open about their proships or darkships in safe servers
-   
+ * queer exclusionists & separatists
+ * americans, canadians, brits, australians. north hemisphereans in general
+ * people who involve minors in their discussions of NSFW and/or NSFL topics/content
+ * people who are favorable towards colonialism, the patriarchy, gender or bioessentialism and similar ideologies
+ * transphobes, racists, ableists, (inter)sexist/sanist, homophobic (+ biphboic etc)... you get the gist!
+
+   <div align="center">
 </td>
 </tr>
 </table>
 </div>
 
-</details>
  </td>
 </tr>
 
 
 
+ </details>
 
-
-
----
+<br>
 <div align="center">
-      <img src="https://komarev.com/ghpvc/?username=fqssilian&color=7092b5&style=plastic&abbreviated=true&label=🌈 " alt="profile views" width="56" />&nbsp;&nbsp;<img src="https://file.garden/ZYNF_8Fgsgr29YN2/e26f5c9e_original.gif" alt="views" width="63" />
-      </div>  
-
-</div>
+<img width="46%" alt="image-ezgif com-effects" src="https://file.garden/ZYNF_8Fgsgr29YN2/cloudivbtm.png" /></div>
