@@ -89,23 +89,23 @@ hello there! i'm (auntie) merveille, a shelly main & fan that has retired from 1
 &nbsp;
 <a href="https://hollowknight.wiki/w/Hollow_Knight:_Silksong"><img src="https://file.garden/ZYNF_8Fgsgr29YN2/ddb5s2k-1a71bd82-ebc9-4a7b-92b7-0d56a20e9c9e.png" width="50"></a>
 &nbsp;
- <a href="https://github.com/gachapun"><img src="https://images.steamusercontent.com/ugc/10505509285409609114/682A102FB2D2D94752F5003FD1B0FDC01991ABA4/" width="50"></a>
+ <a href="https://transformice.fandom.com/wiki/Transformice_Wiki"><img src="https://file.garden/ZYNF_8Fgsgr29YN2/816nf8r.png" width="50"></a>
 &nbsp;
-<a href="https://github.com/gachapun"><img src="https://wiki.leagueoflegends.com/en-us/images/League_of_Legends_Icon.png?3c899" width="50"></a>
+<a href="https://anomaly-cafe.fandom.com/"><img src="https://file.garden/ZYNF_8Fgsgr29YN2/9781978393618d03dc230c9993e2a8ed.webp" width="50"></a>
 &nbsp;
-<a href="https://github.com/gachapun"><img src="https://pbs.twimg.com/profile_images/1362181435151458306/PL_AFPer_400x400.jpg" width="50"></a>
+<a href="https://splatoonwiki.org/wiki/"><img src="https://pbs.twimg.com/profile_images/1362181435151458306/PL_AFPer_400x400.jpg" width="50"></a>
 <br><br>
-<a href="https://github.com/gachapun"><img src="https://cdn.pixabay.com/photo/2019/11/27/14/06/pokemon-4657023_1280.png" width="50"></a>
+<a href="https://bulbapedia.bulbagarden.net/wiki/"><img src="https://cdn.pixabay.com/photo/2019/11/27/14/06/pokemon-4657023_1280.png" width="50"></a>
 &nbsp;
-<a href="https://github.com/gachapun"><img src="https://static.wikia.nocookie.net/characters/images/5/5c/Kirby.png/revision/latest/scale-to-width-down/250?cb=20220927230643" width="50"></a>
+<a href="https://wikirby.com/wiki"><img src="https://static.wikia.nocookie.net/characters/images/5/5c/Kirby.png/revision/latest/scale-to-width-down/250?cb=20220927230643" width="50"></a>
 &nbsp;
-<a href="https://github.com/gachapun"><img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/71bd4b4f-ffa4-43db-afa4-cbd1a788d388/dge68am-ccb423c5-43c8-4985-aa86-0f22ab7b3bfe.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi83MWJkNGI0Zi1mZmE0LTQzZGItYWZhNC1jYmQxYTc4OGQzODgvZGdlNjhhbS1jY2I0MjNjNS00M2M4LTQ5ODUtYWE4Ni0wZjIyYWI3YjNiZmUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.Rj8JbUSUdZ_M7kzbdGKODuNw_YWd07Tq6UAQWyaZfow" width="50"></a>
+<a href="https://cookierun.wiki/"><img src="https://file.garden/ZYNF_8Fgsgr29YN2/images%20(5).jpg" width="50"></a>
 &nbsp;
- <a href="https://github.com/gachapun"><img src="https://images.squarespace-cdn.com/content/v1/61e9c247ef6438235e0b91db/15c3ee32-4edc-4624-9028-dd2f05d8947e/Season_MonkieKid_Icon_Large.png" width="50"></a>
+ <a href="https://genshin-impact.fandom.com/"><img src="https://file.garden/ZYNF_8Fgsgr29YN2/Genshin_Impact.webp" width="50"></a>
 &nbsp;
-<a href="https://github.com/gachapun"><img src="https://static.wikia.nocookie.net/final-space/images/1/10/Mooncake_apperance.png/revision/latest?cb=20211114035849" width="50"></a>
+<a href="https://lgbtqia.wiki/wiki/MOGAI"><img src="https://file.garden/ZYNF_8Fgsgr29YN2/images%20(6).jpg" width="50"></a>
 &nbsp;
-<a href="https://github.com/gachapun"><img src="https://static.wikia.nocookie.net/logopedia/images/4/42/Deltarune_Icon.png/revision/latest?cb=20250625121436" width="50"></a>
+<a href="https://lgbtqia.wiki/wiki/LIOM"><img src="https://file.garden/ZYNF_8Fgsgr29YN2/Liom.jpg" width="50"></a>
 
 ---
 
@@ -114,46 +114,22 @@ hello there! i'm (auntie) merveille, a shelly main & fan that has retired from 1
 <div align="center">
   <img src="https://gifcity.carrd.co/assets/images/gallery13/b09ca980.gif?v=3fc8f5cd" width="25" alt="icon" />
   &nbsp;&nbsp;
-  <a href="https://github.com/fqssilian">da playlist !!!</a>
+  <a href="https://github.com/fqssilian">songs</a>
 </div>
 <br>
 <p align="center">
-<a href="https://open.spotify.com/track/5yaEx1flpZmNBiPyAT8iUx?si=2883e62f063c4d75"><img src="https://i.scdn.co/image/ab67616d0000b27343c9784aec1d1ceb84e8383a" width="100"></a>
+<a href="https://open.spotify.com/track/1SpiQqR3jdJ90YWVeEyTdC"><img src="https://file.garden/ZYNF_8Fgsgr29YN2/ab67616d00001e0241ba92c44ff67fa1fe894cad.png" width="100"></a>
 &nbsp;
-<a href="https://open.spotify.com/track/6MCYfUWQixdULHVaDm4Hgo?si=7e8df6a71a0442f9"><img src="https://i.scdn.co/image/ab67616d00001e02cd4a595ef20e19689e5f1122" width="100"></a>
+<a href="https://open.spotify.com/track/24UeVxRQCinBJtTwWT1158"><img src="https://file.garden/ZYNF_8Fgsgr29YN2/0.png" width="100"></a>
 &nbsp;
-<a href="https://open.spotify.com/track/6G0XriJRNB2Ea1wKcBbvWh?si=9149dfbad683422c"><img src="https://f4.bcbits.com/img/a4222893935_10.jpg" width="100"></a>
+<a href="https://open.spotify.com/track/3clPsjTbx4UOPMeQn7FZkV"><img src="https://file.garden/ZYNF_8Fgsgr29YN2/ab67616d00001e02acf58f591a0627bc06229c3e.png" width="100"></a>
 <br>
 <p align="center">
-<a href="https://open.spotify.com/track/7MRDg3WyBuOO2dA7mn1IYV"><img src="https://i.scdn.co/image/ab67616d0000b273b15e5bdd320d37a69835238f" width="100"></a>
+<a href="https://open.spotify.com/track/1pIeEWK9jvhDPJtpeXaLwB"><img src="https://file.garden/ZYNF_8Fgsgr29YN2/satnithnb.png" width="100"></a>
 &nbsp;
-<a href="https://open.spotify.com/track/52NyS9s5TgkImL4VnRmENh?si=078ce2fe0a7b4828"><img src="https://i.scdn.co/image/ab67616d0000b2734939b32ee146b21f04d47cff" width="100"></a>
+<a href="https://open.spotify.com/track/0XgoXio6L2d5tFhIq0K0ty"><img src="https://file.garden/ZYNF_8Fgsgr29YN2/ab67616d00001e027cc46ab2b35f933dea6139cc%3B.png" width="100"></a>
 &nbsp;
-<a href="https://music.youtube.com/watch?v=lTx3G6h2xyA&si=ZQN9htOYdK3bSVUY&drli=1"><img src="https://static.wikia.nocookie.net/madeon/images/d/d2/Pop_Culture.jpg/revision/latest?cb=20161026164446" width="100"></a>
-
----
-
-<div align="center">
-  <img src="https://gifcity.carrd.co/assets/images/gallery295/07d05094.gif?v=3fc8f5cd" width="20" height="20" alt="icon" />
-  &nbsp;&nbsp;
-  <a href="https://github.com/gachapun">obligatory gachapun corner</a>
-</div>
-  <br>
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HMtcGV8aIAAvI_Z?format=jpg&name=large" width="30%"/>
-<br>
-<br>
-
-<div align="center">
-<table cellspacing="0" cellpadding="0">
-<tr>
-<td width="340" valign="top">
-I REALLY LOVE GACHAPUN BRU I DONT CARE WHAT ANYONE SAYS I SELF PROJECT ONTO THIS SHIP SO BAD. THIS IS MY HETSLOP. i really dont play about gachapun</p>
-</td>
-</tr>
-</table>
-</div>
+<a href="https://open.spotify.com/track/3M1RQSSxQiZs8fooz4Qo0y"><img src="https://file.garden/ZYNF_8Fgsgr29YN2/ab67616d00001e02eea4410b3d10662d41f42002.png" width="100"></a>
 
 
 
@@ -190,7 +166,7 @@ I REALLY LOVE GACHAPUN BRU I DONT CARE WHAT ANYONE SAYS I SELF PROJECT ONTO THIS
   <details>
     <summary align="center">
     &nbsp;&nbsp; <img src="https://file.garden/ZYNF_8Fgsgr29YN2/a5556a4c.gif" width="20" alt="icon" />&nbsp;&nbsp;            
-          <b>i hate u</b></summary>
+          <b>i dislike u</b></summary>
 <div align="center">
 
 </div>
@@ -203,7 +179,7 @@ I REALLY LOVE GACHAPUN BRU I DONT CARE WHAT ANYONE SAYS I SELF PROJECT ONTO THIS
  * queer exclusionists & separatists
  * americans, canadians, brits, australians. north hemisphereans in general
  * people who involve minors in their discussions of NSFW and/or NSFL topics/content
- * people who are favorable towards colonialism, the patriarchy, gender or bioessentialism and similar ideologies
+ * people who are favorable towards colonialism, the patriarchy, gender-essentialism or bio-essentialism and similar ideologies
  * transphobes, racists, ableists, (inter)sexist/sanist, homophobic (+ biphboic etc)... you get the gist!
 
    <div align="center">
